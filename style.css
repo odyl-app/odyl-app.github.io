@@ -1,0 +1,29 @@
+:root { --fond:#FDEEE2; --carte:#FFF8F2; --bleu:#86AEE3; --bleu-fonce:#2D5C9E; --marine:#1F3354; --rose:#F2A9BA; --rose-clair:#FBDDE3; --gris:#765E54; --ligne:#F2D5C0; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fond); color:var(--marine); font:16px/1.6 Inter, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+header { max-width:860px; margin:0 auto; padding:20px 20px 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+.marque { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--marine); font-weight:700; font-size:20px; }
+.marque img { border-radius:12px; }
+nav { display:flex; flex-wrap:wrap; gap:6px; }
+nav a { text-decoration:none; color:var(--bleu-fonce); font-weight:600; font-size:14px; padding:6px 12px; border-radius:14px; }
+nav a:hover { background:var(--rose-clair); }
+nav a[aria-current="page"] { background:var(--bleu); color:#fff; }
+main { max-width:860px; margin:20px auto; padding:28px 32px; background:var(--carte); border-radius:20px; border:1px solid var(--ligne); }
+h1 { font-size:30px; line-height:1.2; margin:0 0 16px; }
+h2 { font-size:21px; margin:32px 0 10px; padding-top:20px; border-top:1px solid var(--ligne); }
+h3 { font-size:17px; margin:22px 0 8px; }
+a { color:var(--bleu-fonce); }
+ul { padding-left:22px; }
+li { margin:4px 0; }
+.brouillon { background:var(--rose-clair); border-left:4px solid var(--rose); padding:12px 16px; border-radius:12px; font-size:14px; margin-bottom:16px; }
+mark { background:#FFE9A8; color:inherit; padding:0 3px; border-radius:4px; }
+.tableau { overflow-x:auto; margin:12px 0; }
+table { border-collapse:collapse; width:100%; font-size:14px; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--ligne); }
+th { background:var(--fond); }
+.cartes { display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); margin-top:20px; }
+.cartes a { display:block; text-decoration:none; color:var(--marine); background:var(--fond); border:1px solid var(--ligne); border-radius:20px; padding:18px; }
+.cartes a:hover { border-color:var(--bleu); }
+.cartes strong { display:block; font-size:17px; color:var(--bleu-fonce); margin-bottom:4px; }
+footer { text-align:center; font-size:13px; color:var(--gris); padding:8px 20px 32px; }
+@media (max-width:600px) { main { padding:20px 18px; margin:14px 10px; } h1 { font-size:25px; } }
